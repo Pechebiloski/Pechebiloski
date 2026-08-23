@@ -48,13 +48,9 @@ O foco atual não é acumular uma infinidade de tecnologias, mas entender profun
 
 ### ⊹ Projetos em Destaque
 
-**🌐 Soraka Wiki**
+**🌐 [Soraka Wiki](https://github.com/Pechebiloski/wikifan-soraka)**
 * Projeto web desenvolvido para praticar estruturação de páginas, estilização, organização de conteúdo e responsividade.
 * Funciona como laboratório para testar novas ideias de desenvolvimento. Planos futuros incluem a integração com JavaScript e APIs.
-* *[Em breve / Repositório Privado]*
-
-**🧪 Exercícios & Projetos Pessoais**
-* Pequenas aplicações desenvolvidas para fixar conceitos: **Todo List**, **Calculadora**, **Anotações de Emoções** e **Blog**.
 
 <br>
 
@@ -74,7 +70,7 @@ Navegue pelos repositórios da minha jornada acadêmica:
 - 📚 **Projetos em C** — Exercícios e trabalhos acadêmicos da faculdade.
 - 🧠 **Lógica & Algoritmos** — Resolução de problemas e raciocínio lógico.
 - 🌐 **[Desenvolvimento Web](https://github.com/Pechebiloski/Projeto-Rocketseat)** — Práticas de HTML, CSS e JavaScript.
-- 🧪 **Projetos Pessoais** — Aplicações e experimentos próprios.
+- 🧪 **[Projetos Pessoais](https://github.com/Pechebiloski/backend-learning)** — Aplicações e experimentos próprios.
 - 📖 **Anotações de Estudo** — Resumos e documentações do meu aprendizado.
 
 <br>
