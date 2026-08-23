@@ -1,116 +1,92 @@
-# ♡ Pechebiloski
-### **estudante de Ciência da Computação** · *aprendendo, construindo e documentando*
+<div align="center">
 
-Olá! Eu sou Peche, estudante de Ciência da Computação.  
-Este GitHub é o meu espaço para registrar minha evolução durante a graduação, desde exercícios e projetos acadêmicos até experimentos pessoais e estudos independentes.
+# ୨୧ Pechebiloski
 
-Ainda estou construindo minha base, então este perfil acompanha esse processo: **o que estou aprendendo, o que estou praticando e o que quero explorar a seguir.**
+*estudante de Ciência da Computação · aprendendo, construindo e documentando*
 
----
+⊹ ˚₊ ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ ₊˚ ⊹
 
-### ♡ Sobre mim
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-F2E5D5?style=flat&logo=html5&logoColor=5B7065)
+![CSS3](https://img.shields.io/badge/CSS3-E8F0FE?style=flat&logo=css3&logoColor=5B7065)
+![JavaScript](https://img.shields.io/badge/JavaScript-FCE1E4?style=flat&logo=javascript&logoColor=5B7065)
+![Python](https://img.shields.io/badge/Python-E8DFF5?style=flat&logo=python&logoColor=5B7065)
 
-Atualmente estou no início da graduação em Ciência da Computação e tenho interesse em construir uma base sólida em programação e desenvolvimento de software.
+</div>
 
-No momento, meus estudos estão principalmente voltados para:
-- 💡 **Programação e lógica**
-- ⚙️ **Linguagem C**
-- 🌐 **Desenvolvimento Web** (*HTML, CSS e fundamentos de JavaScript*)
-- 🐍 **Automação com Python**
-- 📡 **Redes de Computadores**
-- 🛡️ **Fundamentos de Segurança da Informação**
+<br>
 
-Gosto de aprender colocando as coisas em prática. Por isso, além dos estudos acadêmicos, utilizo pequenos projetos para testar conceitos, encontrar problemas e entender melhor como as coisas funcionam.
+### ⊹ Olá! Eu sou Peche
 
-Meu objetivo durante a graduação é continuar desenvolvendo minha base e buscar uma oportunidade de estágio na área de tecnologia.
+Estudante de Ciência da Computação construindo uma base sólida em computação e desenvolvimento de software. Este perfil é o meu espaço para registrar minha evolução durante a graduação, desde exercícios acadêmicos até experimentos pessoais e estudos independentes.
 
----
+O foco atual não é acumular uma infinidade de tecnologias, mas entender profundamente os fundamentos e transformar teoria em prática cotidiana.
 
-### ♡ Estudos atuais
+<br>
 
-Atualmente estou construindo minha base em diferentes áreas da computação:
+### ୨୧ Estudos Atuais
 
-| Área | Atualmente |
+| Área | Foco e Aplicação |
 | :--- | :--- |
-| **Programação** | Fundamentos, lógica e resolução de problemas |
-| **C** | Estudos acadêmicos e exercícios |
-| **Web** | HTML, CSS e JavaScript |
-| **Python** | Automação e prática |
-| **Redes** | Fundamentos de Redes de Computadores |
-| **Segurança** | Fundamentos de Segurança da Informação |
+| **Programação** | Lógica de programação, algoritmos e resolução de problemas |
+| **Linguagem C** | Estudos acadêmicos e exercícios de estrutura |
+| **Desenvolvimento Web** | HTML, CSS e conceitos fundamentais de JavaScript |
+| **Python** | Automação e práticas de scripts |
+| **Redes & Segurança** | Fundamentos de Redes de Computadores e Segurança da Informação |
 
-> *Meu foco neste momento não é aprender o maior número possível de tecnologias, mas entender bem os fundamentos e transformar o conhecimento em prática.*
+<br>
 
----
+### ⌁ Tecnologias & Fundamentos
 
-### ♡ Tecnologias & Ferramentas
+**Em Aprendizado**
+> `C` · `HTML5` · `CSS3` · `JavaScript` · `Python`
 
-#### **Aprendendo**
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Conceitos & Base**
+> `Lógica de Programação` · `Algoritmos` · `Git & GitHub` · `Redes de Computadores` · `Segurança da Informação`
 
-#### **Fundamentos**
-`Lógica de Programação` · `Algoritmos` · `Git` · `GitHub` · `Redes` · `Segurança da Informação`
+<br>
 
-*Esta lista acompanha minha evolução e será atualizada conforme novos conhecimentos forem realmente incorporados aos meus estudos.*
+### ⊹ Projetos em Destaque
 
----
+**🌐 Soraka Wiki**
+* Projeto web desenvolvido para praticar estruturação de páginas, estilização, organização de conteúdo e responsividade.
+* Funciona como laboratório para testar novas ideias de desenvolvimento. Planos futuros incluem a integração com JavaScript e APIs.
+* *[Em breve / Repositório Privado]*
 
-### ♡ Projetos
+**🧪 Exercícios & Projetos Pessoais**
+* Pequenas aplicações desenvolvidas para fixar conceitos: **Todo List**, **Calculadora**, **Anotações de Emoções** e **Blog**.
 
-Alguns dos projetos que fazem parte da minha jornada de aprendizagem:
+<br>
 
-#### 🌐 **Soraka Wiki**
-Projeto web desenvolvido inicialmente com **HTML e CSS**, criado como forma de praticar estruturação de páginas, estilização, organização de conteúdo e responsividade.  
-O projeto também serve como espaço para experimentar novas ideias de desenvolvimento Web. *Planos futuros incluem a utilização de JavaScript e APIs.*  
-👉 [Ver projeto](#) *(não esta publico ainda)*
+### ୨୧ Formação Acadêmica
 
-#### 🧪 **Projetos Pessoais**
-Pequenos projetos desenvolvidos para transformar conceitos estudados em prática:
-- 📝 **Todo List**
-- 🧮 **Calculadora**
-- 💭 **Anotações de emoções**
-- 📰 **Blog**
+* **🎓 Ciência da Computação** — *Graduação em andamento*  
+  Construção de base em lógica, algoritmos, arquitetura de computadores, redes e segurança da informação.
+* **🚀 Discover — Fundamentos da Programação Web** — *Rocketseat*  
+  Curso focado na base do desenvolvimento Web e estruturação de software.
 
-*Projetos pequenos também fazem parte da construção da base. A ideia é registrar não apenas projetos "prontos", mas também aquilo que estou aprendendo enquanto os desenvolvo.*
+<br>
 
----
+### ˚₊ Guia do Repositório
 
-### ♡ Formação
+Navegue pelos repositórios da minha jornada acadêmica:
 
-* 🎓 **Ciência da Computação** — *Graduação em andamento*  
-  Atualmente construindo conhecimentos em programação, algoritmos, fundamentos de computação, Redes de Computadores e Segurança da Informação.
+- 📚 **Projetos em C** — Exercícios e trabalhos acadêmicos da faculdade.
+- 🧠 **Lógica & Algoritmos** — Resolução de problemas e raciocínio lógico.
+- 🌐 **[Desenvolvimento Web](https://github.com/Pechebiloski/Projeto-Rocketseat)** — Práticas de HTML, CSS e JavaScript.
+- 🧪 **Projetos Pessoais** — Aplicações e experimentos próprios.
+- 📖 **Anotações de Estudo** — Resumos e documentações do meu aprendizado.
 
-* 🚀 **Discover — Fundamentos da Programação Web** — *Rocketseat*  
-  Curso voltado aos fundamentos do desenvolvimento Web.
+<br>
 
----
-
-### ♡ Estudos & Progresso
-
-Quero utilizar este GitHub não apenas como portfólio, mas também como um registro da minha evolução acadêmica. Minha organização atual:
-
-* 📚 **[Projetos acadêmicos em C](#)** — Exercícios, trabalhos e projetos desenvolvidos durante a graduação.
-* 🧠 **[Lógica & resolução de problemas](#)** — Exercícios utilizados para praticar raciocínio lógico, algoritmos e fundamentos de programação.
-* 🌐 **[Desenvolvimento Web](https://github.com/Pechebiloski/Projeto-Rocketseat)** — Projetos e estudos relacionados a HTML, CSS, JavaScript e desenvolvimento de páginas Web.
-* 🧪 **[Projetos pessoais](#)** — Experimentos e aplicações desenvolvidos por iniciativa própria para reforçar conhecimentos.
-* 📖 **[Estudos & anotações](#)** — Resumos, anotações e materiais produzidos durante meus estudos.
-
----
-
-### ♡ Minha evolução
-
-Este perfil vai mudar conforme eu avanço na graduação.
+### ♡ Mapa da Jornada
 
 ```text
 ╭──────────────────────────────╮
-│      Ciência da Computação   │
+│     Ciência da Computação    │
 ╰──────────────┬───────────────╯
                │
-        fundamentos
+          fundamentos
                │
         ┌──────┴──────┐
         │             │
@@ -119,16 +95,16 @@ Este perfil vai mudar conforme eu avanço na graduação.
         └──────┬──────┘
                │
         desenvolvimento
-             Web
+              Web
                │
-       ┌───────┴────────┐
-       │                │
-     HTML/CSS       JavaScript
-       │                │
-       └───────┬────────┘
+        ┌──────┴──────┐
+        │             │
+     HTML/CSS    JavaScript
+        │             │
+        └──────┬──────┘
                │
-          Python
-        automação
+            Python
+           automação
                │
         ┌──────┴──────┐
         │             │
