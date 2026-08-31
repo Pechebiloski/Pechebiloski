@@ -8,16 +8,6 @@
   and building a strong foundation for a career in front-end development.
 </p>
 
-## Let's connect
-
-<p>
-  <a href="https://www.linkedin.com/in/khethlyn-pechebiloski-050b46372" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/cafezinhodev" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
 
 ## Skills & Technologies
 
@@ -57,17 +47,14 @@ A web development study project built while following Rocketseat's DevLinks cour
 
 [View Project](https://github.com/Pechebiloski/Projeto-Rocketseat)
 
----
 
-## GitHub Statistics
+## Let's connect
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Pechebiloski&show_icons=true&theme=default" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pechebiloski&layout=compact&theme=default" alt="Most Used Languages" />
+  <a href="https://www.linkedin.com/in/khethlyn-pechebiloski-050b46372" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/cafezinhodev" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
 </p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pechebiloski&theme=default" alt="GitHub Streak" />
-
-## GitHub Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pechebiloski&radius=16&theme=xcode&area=true" height="300" alt="GitHub Activity Graph" />
