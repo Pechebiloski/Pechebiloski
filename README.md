@@ -1,107 +1,77 @@
-<div align="center">
+<h1 align="center">Hi, I'm Peche! ♡</h1>
 
-# ୨୧ Pechebiloski
+<h3 align="center">Computer Science Student | Front-end Developer in Training</h3>
 
-*estudante de Ciência da Computação · aprendendo, construindo e documentando*
+<p align="center">
+  Computer Science student and developer in training, learning through personal projects,
+  academic studies, and hands-on experimentation. Currently focused on web development
+  and building a strong foundation for a career in front-end development.
+</p>
 
-⊹ ˚₊ ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ ₊˚ ⊹
+## Let's connect
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-F2E5D5?style=flat&logo=html5&logoColor=5B7065)
-![CSS3](https://img.shields.io/badge/CSS3-E8F0FE?style=flat&logo=css3&logoColor=5B7065)
-![JavaScript](https://img.shields.io/badge/JavaScript-FCE1E4?style=flat&logo=javascript&logoColor=5B7065)
-![Python](https://img.shields.io/badge/Python-E8DFF5?style=flat&logo=python&logoColor=5B7065)
+<p>
+  <a href="https://www.linkedin.com/in/khethlyn-pechebiloski-050b46372" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/cafezinhodev" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p>
 
-</div>
+## Skills & Technologies
 
-<br>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
+</p>
 
-### ⊹ Olá! Eu sou Peche
+## Projects
 
-Estudante de Ciência da Computação construindo uma base sólida em computação e desenvolvimento de software. Este perfil é o meu espaço para registrar minha evolução durante a graduação, desde exercícios acadêmicos até experimentos pessoais e estudos independentes.
+### Wiki Soraka
 
-O foco atual não é acumular uma infinidade de tecnologias, mas entender profundamente os fundamentos e transformar teoria em prática cotidiana.
+A personal web development study project built as a themed wiki centered around Soraka. Created to practice HTML, CSS, JavaScript, and API integration through an interactive and research-based project.
 
-<br>
+Soraka and all League of Legends-related content are the property of Riot Games.
 
-### ୨୧ Estudos Atuais
+[View Project](https://github.com/Pechebiloski/wikifan-soraka)
 
-| Área | Foco e Aplicação |
-| :--- | :--- |
-| **Programação** | Lógica de programação, algoritmos e resolução de problemas |
-| **Linguagem C** | Estudos acadêmicos e exercícios de estrutura |
-| **Desenvolvimento Web** | HTML, CSS e conceitos fundamentais de JavaScript |
-| **Python** | Automação e práticas de scripts |
-| **Redes & Segurança** | Fundamentos de Redes de Computadores e Segurança da Informação |
+---
 
-<br>
+### Backend Studies
 
-### ⌁ Tecnologias & Fundamentos
+A repository dedicated to my backend development studies. It contains exercises, practical projects, and notes covering fundamental concepts, APIs, and databases.
 
-**Em Aprendizado**
-> `C` · `HTML5` · `CSS3` · `JavaScript` · `Python`
+[View Project](https://github.com/Pechebiloski/backend-learning)
 
-**Conceitos & Base**
-> `Lógica de Programação` · `Algoritmos` · `Git & GitHub` · `Redes de Computadores` · `Segurança da Informação`
+---
 
-<br>
+### DevLinks | Web Development Study
 
-### ⊹ Projetos em Destaque
+A web development study project built while following Rocketseat's DevLinks course. It explores HTML, CSS, JavaScript, Git, GitHub, and Figma through the creation of a customizable online link aggregator.
 
-**🌐 [Soraka Wiki](https://github.com/Pechebiloski/wikifan-soraka)**
-* Projeto web desenvolvido para praticar estruturação de páginas, estilização, organização de conteúdo e responsividade.
-* Funciona como laboratório para testar novas ideias de desenvolvimento. Planos futuros incluem a integração com JavaScript e APIs.
+[View Project](https://github.com/Pechebiloski/Projeto-Rocketseat)
 
-<br>
+---
 
-### ୨୧ Formação Acadêmica
+## GitHub Statistics
 
-* **🎓 Ciência da Computação** — *Graduação em andamento*  
-  Construção de base em lógica, algoritmos, arquitetura de computadores, redes e segurança da informação.
-* **🚀 Discover — Fundamentos da Programação Web** — *Rocketseat*  
-  Curso focado na base do desenvolvimento Web e estruturação de software.
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Pechebiloski&show_icons=true&count_private=true&theme=default" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pechebiloski&layout=compact&theme=default" alt="Most Used Languages" />
+</p>
 
-<br>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pechebiloski&theme=default" alt="GitHub Streak" />
 
-### ˚₊ Guia do Repositório
+## GitHub Trophies
 
-Navegue pelos repositórios da minha jornada acadêmica:
+<img src="https://github-profile-trophy.vercel.app/?username=Pechebiloski" alt="GitHub Trophies" />
 
-- 📚 **Projetos em C** — Exercícios e trabalhos acadêmicos da faculdade.
-- 🧠 **Lógica & Algoritmos** — Resolução de problemas e raciocínio lógico.
-- 🌐 **[Desenvolvimento Web](https://github.com/Pechebiloski/Projeto-Rocketseat)** — Práticas de HTML, CSS e JavaScript.
-- 🧪 **[Projetos Pessoais](https://github.com/Pechebiloski/backend-learning)** — Aplicações e experimentos próprios.
-- 📖 **Anotações de Estudo** — Resumos e documentações do meu aprendizado.
+## GitHub Activity
 
-<br>
-
-### ♡ Mapa da Jornada
-
-```text
-╭──────────────────────────────╮
-│     Ciência da Computação    │
-╰──────────────┬───────────────╯
-               │
-          fundamentos
-               │
-        ┌──────┴──────┐
-        │             │
-      lógica          C
-        │             │
-        └──────┬──────┘
-               │
-        desenvolvimento
-              Web
-               │
-        ┌──────┴──────┐
-        │             │
-     HTML/CSS    JavaScript
-        │             │
-        └──────┬──────┘
-               │
-            Python
-           automação
-               │
-        ┌──────┴──────┐
-        │             │
-      Redes       Segurança
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pechebiloski&radius=16&theme=xcode&area=true&order=5" height="300" alt="GitHub Activity Graph" />
