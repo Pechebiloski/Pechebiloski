@@ -62,16 +62,12 @@ A web development study project built while following Rocketseat's DevLinks cour
 ## GitHub Statistics
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Pechebiloski&show_icons=true&count_private=true&theme=default" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Pechebiloski&show_icons=true&theme=default" alt="GitHub Statistics" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pechebiloski&layout=compact&theme=default" alt="Most Used Languages" />
 </p>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pechebiloski&theme=default" alt="GitHub Streak" />
 
-## GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=Pechebiloski" alt="GitHub Trophies" />
-
 ## GitHub Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pechebiloski&radius=16&theme=xcode&area=true&order=5" height="300" alt="GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pechebiloski&radius=16&theme=xcode&area=true" height="300" alt="GitHub Activity Graph" />
