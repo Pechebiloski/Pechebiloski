@@ -49,7 +49,7 @@ A web development study project built while following Rocketseat's DevLinks cour
   [View Project](https://github.com/Pechebiloski/Projeto-Rocketseat)
 
 
-## Let's connect
+<h3 align="center">Let's connect</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/khethlyn-pechebiloski-050b46372" target="_blank">
