@@ -1,82 +1,81 @@
-<h1 align="center">Hi, I'm Peche! ♡</h1>
+<div align="center">
 
-<h3 align="center">Computer Science Student | Developer in Training</h3>
+# Hi, I'm Peche! ♡
 
-<p align="center"> Computer Science student learning through personal projects, academic studies, and hands-on experimentation. <br> Currently exploring web development, backend development, and software engineering. </p>
+### Computer Science Student | Full Stack & Front-end Developer
 
-<br>
+Building accessible web applications, REST APIs, and automation tools.  
+Focused on turning complex technical concepts into clean, user-friendly software.
 
-<h2 align="center">Skills & Technologies</h2>
+---
 
-<p align="center"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" alt="Prisma" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/> </p>
+### Skills & Technologies
 
-<br>
-
-<h2 align="center">Projects</h2>
-
-<h3 align="center">Java API · Maintenance Management</h3>
-
-<p align="center"> REST API developed with Java and Spring Boot, using MongoDB, validation, exception handling, OpenAPI documentation, and Design Patterns. </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/Projeto-dio">View Project →</a> </p>
-
-<hr>
-
-<h3 align="center">MERN · Flash Tattoo Management</h3>
-
-<p align="center"> Full-stack study project for managing tattoo flash designs, prices, images, and CRUD operations. </p>
-
-<p align="center"> MongoDB · Express · React · Node.js </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/Projeto-MERN-Crash-Course">View Project →</a> </p>
-
-<hr>
-
-<h3 align="center">Backend Studies</h3>
-
-<p align="center"> Practical backend studies covering APIs, CRUD operations, Node.js, Express, Prisma, and MongoDB. </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/backend-learning">View Project →</a> </p>
-
-<hr>
-
-<h3 align="center">Study Projects</h3>
-
-<p align="center"> A collection of small projects and exercises created while studying programming and web development. </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/Study-projects">Repository</a> · <a href="https://github.com/Pechebiloski/Study-projects/tree/main/calculadora">Calculator</a> </p>
-
-<hr>
-
-<h3 align="center">Wiki Soraka</h3>
-
-<p align="center"> A themed web project created to practice HTML, CSS, JavaScript, research, and API integration. </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/wikifan-soraka">View Project →</a> </p>
-
-<hr>
-
-<h3 align="center">DevLinks</h3>
-
-<p align="center"> Web development study project built while learning HTML, CSS, JavaScript, Git, GitHub, and Figma. </p>
-
-<p align="center"> <a href="https://github.com/Pechebiloski/Projeto-Rocketseat">View Project →</a> </p>
-
-<br>
-
-<h2 align="center">Let's connect ♡</h2>
+### Skills & Technologies
 
 <p align="center">
-  <a href="https://github.com/Pechebiloski">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/khethlyn-pechebiloski-050b46372">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://www.instagram.com/cafezinhodev">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+  <img src="https://img.shields.io/badge/Python-242938?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-242938?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C-242938?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/HTML5-242938?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-242938?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <br />
+  <img src="https://img.shields.io/badge/React-242938?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-242938?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-242938?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/FastAPI-242938?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <br />
+  <img src="https://img.shields.io/badge/MongoDB-242938?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-242938?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Prisma-242938?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Git-242938?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Figma-242938?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
 </p>
 
+---
+
+### Featured Projects
+
+#### [Portal da Cidadania e Juventude](https://github.com/Pechebiloski/portal-cidadania-juventude)
+Interactive educational web application featuring custom character sprites, an interactive quiz, and a historical timeline.  
+`React` · `JavaScript` · `CSS3` · `Vercel`
+
+#### [Certificate Automation API](https://github.com/Pechebiloski)
+Automation tool built to streamline certificate generation and delivery workflows for community tech initiatives.  
+`Python` · `FastAPI`
+
+#### [Java API · Maintenance Management](https://github.com/Pechebiloski)
+REST API featuring MongoDB integration, data validation, exception handling, OpenAPI documentation, and Design Patterns.  
+`Java` · `Spring Boot` · `MongoDB` · `OpenAPI`
+
+#### [MERN · Flash Tattoo Management](https://github.com/Pechebiloski/Projeto-MERN-Crash-Course)
+Full-stack application for managing flash tattoo designs, pricing, image uploads, and complete CRUD operations.  
+`MongoDB` · `Express` · `React` · `Node.js`
+
+#### [Wiki Soraka](https://github.com/Pechebiloski/wikifan-soraka)
+Themed web application built with semantic HTML, responsive layouts, DOM manipulation, and external API integration.  
+`HTML5` · `CSS3` · `JavaScript`
+
+---
+
+### What I'm Building & Contributing To
+
+- **Web Accessibility & Front-end:** Developing accessible interfaces with keyboard navigation support and Libras integration for retail/POS (PDV) solutions.
+- **Software & Automation:** Creating custom web systems, landing pages, and Python/Node.js automations.
+
+---
+
+### Let's connect ♡
+
+<a href="SEU_LINK_DO_LINKEDIN" aria-label="LinkedIn Profile">
+  <img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://peixeablossky.com.br" aria-label="Personal Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-8295A3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:devpechebiloski@gmail.com" aria-label="Send an email">
+  <img src="https://img.shields.io/badge/Email-C68D9D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+</div>
