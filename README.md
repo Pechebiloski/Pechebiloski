@@ -68,10 +68,10 @@ Themed web application built with semantic HTML, responsive layouts, DOM manipul
 
 ### Let's connect ♡
 
-<a href="SEU_LINK_DO_LINKEDIN" aria-label="LinkedIn Profile">
+<a href="www.linkedin.com/in/khethlyn-pechebiloski" aria-label="LinkedIn Profile">
   <img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://peixeablossky.com.br" aria-label="Personal Portfolio">
+<a href="https://pechebiloski.com.br" aria-label="Personal Portfolio">
   <img src="https://img.shields.io/badge/Portfolio-8295A3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 <a href="mailto:devpechebiloski@gmail.com" aria-label="Send an email">
